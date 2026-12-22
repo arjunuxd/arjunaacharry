@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arjunuxd.github.io/arjunaacharry/sitemap.xml
+Sitemap: https://arjunaacharry-three.vercel.app/sitemap.xml
